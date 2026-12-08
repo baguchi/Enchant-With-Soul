@@ -86,8 +86,8 @@ public class CommonEventHandler {
 
         if (event.getEntity() instanceof IEnchantCap cap) {
 
-            if (cap.getEnchantCap().hasEnchant() && cap.getEnchantCap().getMobEnchantType().is(SoulMobEnchantTypes.SOUL)) {
-                event.setAmount(event.getAmount() / 3);
+            if (cap.getEnchantCap().hasEnchant() && cap.getEnchantCap().getMobEnchantType(livingEntity).is(SoulMobEnchantTypes.SOUL)) {
+                event.setAmount(event.getAmount() / 2);
             }
         }
 
